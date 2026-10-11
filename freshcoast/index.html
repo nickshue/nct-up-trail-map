@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Fresh Coast Weekend Plan</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Our Fresh Coast Film Festival plan, Oct 15-18, 2026, Marquette.">
+<meta property="og:title" content="Fresh Coast Weekend Plan">
+<meta property="og:description" content="Our Fresh Coast Film Festival plan, Oct 15-18, 2026, Marquette.">
+<meta property="og:type" content="website">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fresh Coast">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f3f6f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c161c" media="(prefers-color-scheme: dark)">
+<style>img{max-width:100%}[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: sticky day tabs over a single-column timeline of ticket-stub rows, time on the left edge */
+:root{
+  --bg:#f3f6f7; --surface:#ffffff; --fg:#14232c; --muted:#5a6d78; --line:#d6e0e4;
+  --lake:#0f4c66; --ice:#d9eef4; --sun:#c96a14; --sun-bg:#fbefe2; --opt:#7b8a93;
+  --display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0c161c; --surface:#13222a; --fg:#e4edf0; --muted:#93a7b1; --line:#24363f;
+  --lake:#7cc4de; --ice:#16313d; --sun:#f0a35a; --sun-bg:#2c1f12; --opt:#7d8f98; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0c161c; --surface:#13222a; --fg:#e4edf0; --muted:#93a7b1; --line:#24363f;
+  --lake:#7cc4de; --ice:#16313d; --sun:#f0a35a; --sun-bg:#2c1f12; --opt:#7d8f98; color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:15px;line-height:1.45}
+.wrap{max-width:640px;margin:0 auto;padding-inline:16px;padding-block:20px 48px}
+header h1{font-family:var(--display);font-weight:700;font-size:2.1rem;line-height:1;margin:0;letter-spacing:.01em;text-wrap:balance}
+header p{margin:.35rem 0 0;color:var(--muted);font-size:.9rem}
+.now{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--ice);display:flex;flex-direction:column;gap:2px}
+.now .lbl{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;color:var(--lake);font-weight:600}
+.now .what{font-weight:600}
+.now .where{color:var(--muted);font-size:.88rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;background:var(--bg);margin-top:16px;padding-block:8px;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;border-bottom:1px solid var(--line)}
+nav button{font-family:var(--display);font-size:1.05rem;font-weight:600;letter-spacing:.03em;padding:8px 4px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer;display:flex;flex-direction:column;align-items:center;line-height:1.1}
+nav button small{font-family:var(--body);font-size:.7rem;font-weight:500;color:var(--muted);letter-spacing:0}
+nav button[aria-selected="true"]{background:var(--lake);border-color:var(--lake);color:var(--bg)}
+nav button[aria-selected="true"] small{color:var(--bg);opacity:.85}
+nav button:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+.daynote{margin:16px 0 4px;color:var(--muted);font-size:.9rem}
+ol.slots{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:10px}
+.slot{display:grid;grid-template-columns:64px 1fr;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.slot .t{font-family:var(--display);font-weight:700;font-size:1.25rem;padding:12px 8px;text-align:center;border-right:1px dashed var(--line);font-variant-numeric:tabular-nums;line-height:1.05}
+.slot .t span{display:block;font-size:.72rem;font-weight:500;color:var(--muted);letter-spacing:.04em;margin-top:2px}
+.slot .b{padding:12px 14px;min-width:0;display:flex;flex-direction:column;gap:4px}
+.slot h3{margin:0;font-size:1.02rem;font-weight:600;line-height:1.25}
+.slot h3 a{color:inherit;text-decoration:none}
+.slot h3 a:hover{text-decoration:underline}
+.meta{color:var(--muted);font-size:.85rem;font-variant-numeric:tabular-nums}
+.why{font-size:.9rem}
+.films{font-size:.8rem;color:var(--muted)}
+.alt{margin-top:4px;padding-top:6px;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted)}
+.alt b{color:var(--fg);font-weight:600}
+.tag{align-self:flex-start;font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;font-weight:600;padding:2px 7px;border-radius:4px;background:var(--ice);color:var(--lake)}
+.slot.martha{border-color:var(--sun)}
+.slot.martha .t{background:var(--sun-bg);color:var(--sun)}
+.slot.martha .tag{background:var(--sun-bg);color:var(--sun)}
+.slot.optional{border-style:dashed}
+.slot.optional .t{color:var(--opt)}
+.slot.live{box-shadow:0 0 0 2px var(--lake)}
+.foot{margin-top:24px;color:var(--muted);font-size:.8rem}
+.foot a{color:var(--lake)}
+@media (prefers-reduced-motion:no-preference){nav button{transition:background .15s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Fresh Coast · Our Weekend</h1>
+    <p>Oct 15–18, 2026 · Marquette. Join Us Tomorrow by Martha Shue, twice.</p>
+    <div class="now" id="now" hidden>
+      <span class="lbl" id="nowLbl">Up next</span>
+      <span class="what" id="nowWhat"></span>
+      <span class="where" id="nowWhere"></span>
+    </div>
+  </header>
+  <nav role="tablist" id="tabs"></nav>
+  <p class="daynote" id="daynote"></p>
+  <ol class="slots" id="slots"></ol>
+  <p class="foot">Venues are mostly within a half-mile walk of the Commons. Schedule subject to change; check <a href="https://freshcoastfilm.com/schedule/" target="_blank" rel="noopener">freshcoastfilm.com/schedule</a>.</p>
+</div>
+
+<script>
+const B = "https://freshcoastfilm.com/blocks/2026/";
+const DAYS = [
+ {id:"thu", label:"Thu", date:"2026-10-15", short:"Oct 15", note:"Free kickoff. No pass needed.", slots:[
+  {t:"17:00", mins:180, title:"Fresh Coast Free!", link:B+"fresh-coast-free", venue:"Basecamp tent, Lower Harbor Park",
+   why:"Food trucks and bluegrass from 5. Films start at 7 (63 min). Bring a chair and blanket.",
+   films:"Choosing Trail · Currentcy · Hometown Hype · Alchemical Artistry · Representing Flint",
+   alt:"Seeing <b>Choosing Trail</b> here means you can skip the Bikes! block."}
+ ]},
+ {id:"fri", label:"Fri", date:"2026-10-16", short:"Oct 16", note:"The must-do day.", slots:[
+  {t:"10:00", mins:47, title:"Join Us Tomorrow", link:B+"join-us-tomorrow", venue:"Women's Federated Clubhouse", martha:true, tag:"Martha's film",
+   why:"First screening. Martha's 9-minute film about dipping in Lake Superior through the winter.",
+   films:"Join Us Tomorrow · Beneath the Ice · Rodeo On Ice · Cold Blooded Kari · Forever in the Mountains",
+   alt:"Missed by being here: <b>Best Day Ever</b> (adaptive mountain biking). It only plays this slot."},
+  {t:"12:00", mins:56, title:"Technically Speaking", link:B+"technically-speaking", venue:"Blackrocks Brewery",
+   why:"Forward-facing sonar in fishing, surgical robots, and 7 days dodging Flock cameras and Ring doorbells.",
+   films:"How technology is ruining fishing… · Robots to the Rescue · I spent 7 days evading America's 82 million surveillance cameras",
+   alt:"Or <b>This is Not a Hobby</b> at Bluff Street Station (also Sun 10). Only other showing of this one is Sun 10."},
+  {t:"14:00", mins:51, title:"Can't Stop Won't Stop", link:B+"can-t-stop-won-t-stop", venue:"Bluff Street Station",
+   why:"1963 Everest footage, skatepark-as-art, and a solo canoe trip from Washington to Florida.",
+   films:"BIG JIM: An American on Everest · Endless Ride · Keep on Strokin'",
+   alt:"Or <b>Love Stories</b> at Honorable Distillery. Its other showing clashes with Sat's Join Us Tomorrow."},
+  {t:"16:00", mins:120, title:"Outdoor tours", link:"https://freshcoastfilm.com/tours/", venue:"Around Marquette County", optional:true,
+   why:"Pass holders only, limited spots. Or just rest before the evening."},
+  {t:"19:00", mins:80, title:"Aanikoobijigan", link:B+"aanikoobijigan-ancestor-great-grandparent-great-grandchild", venue:"Basecamp tent, Lower Harbor Park", optional:true,
+   why:"Evening feature on Anishinaabe repatriation work. Won Sundance NEXT Audience Award. Optional."},
+  {t:"21:00", mins:120, title:"After-party", venue:"Blackrocks Brewery", optional:true,
+   why:"Filmmakers mingle here. A good one to go to with Martha."}
+ ]},
+ {id:"sat", label:"Sat", date:"2026-10-17", short:"Oct 17", note:"Her second screening, then three more blocks.", slots:[
+  {t:"08:30", mins:75, title:"Filmmaker Panel: Finding Story", link:B+"filmmaker-panel-1", venue:"Delft Marquee Room (upstairs, by Donckers)", optional:true,
+   why:"Coffee at 8:30, talk 9:00–9:45. Optional."},
+  {t:"10:00", mins:47, title:"Join Us Tomorrow", link:B+"join-us-tomorrow", venue:"The Honorable Distillery", martha:true, tag:"Martha's film",
+   why:"Second screening. The Cold Blooded Kari filmmaker and subject attend Sat and Sun only, so expect a fuller Q&A.",
+   films:"Join Us Tomorrow · Beneath the Ice · Rodeo On Ice · Cold Blooded Kari · Forever in the Mountains",
+   alt:"Get-out-of-jail options that only play now: <b>Natural World of the Bay</b>, <b>Good Grief</b>, <b>Flashback I or II</b>. Water is Life repeats Sun 2."},
+  {t:"12:00", mins:55, title:"Runners and Chasers", link:B+"runners-and-chasers", venue:"Blackrocks Brewery",
+   why:"The Anderson Lake Backyard Ultra here in the UP, a 100-mile Alaska comeback, and a canoe-portage half marathon.",
+   films:"Still Running · Cold Sober · Half Marathon All Canoe · Miss Adventure",
+   alt:"Or <b>Bikes!</b> at Bluff Street Station."},
+  {t:"14:00", mins:98, title:"The Fisherman's Tale", link:B+"the-fisherman-s-tale", venue:"PWPL Community Room",
+   why:"The last commercial fishermen on the Great Lakes. Staff Pick. Runs to about 3:40.",
+   alt:"Sat-only swaps: <b>Grounded</b> (Ore Dock Station, 85 min) or <b>Witchy Boots</b> (Ore Dock Community Space, women in craft beer)."},
+  {t:"19:00", mins:120, title:"A Decade of Fresh Coast", link:B+"adventure-conservation-inspiration-a-decade-of-fresh-coast-and-friends", venue:"Basecamp tent, Lower Harbor Park", tag:"Headline",
+   why:"10th-anniversary show with special guests. Only plays once."},
+  {t:"21:00", mins:120, title:"After-party", venue:"Ore Dock Brewing", optional:true,
+   why:"Last big social of the fest."}
+ ]},
+ {id:"sun", label:"Sun", date:"2026-10-18", short:"Maybe", note:"Only if you feel like it. Each slot has two good choices.", slots:[
+  {t:"10:00", mins:54, title:"This is Not a Hobby", link:B+"this-is-not-a-hobby", venue:"Ore Dock Brewing, The Station",
+   why:"Mall Video Store, a night-hiking artist, and a Milky Way time-lapse in the Rockies.",
+   alt:"Or <b>With Intention</b> at Blackrocks: Great Lakes sauna culture and climbing-hold shaping."},
+  {t:"12:00", mins:52, title:"A Perpetual Series of Occasions for Hope", link:B+"a-perpetual-series-of-occasions-for-hope", venue:"Ore Dock Brewing, Community Space",
+   why:"Jac, an 86-year-old Michigan fly-fishing guide, plus monster carp with the Shorelunch crew.",
+   alt:"Or <b>Conservation Connections</b> at Blackrocks (sturgeon restoration, wildlife photography)."},
+  {t:"14:00", mins:65, title:"Isle of Ghosts", link:B+"isle-of-ghosts", venue:"Ore Dock Brewing, The Station",
+   why:"Off-trail on Michipicoten Island, Lake Superior's lesser-known Isle Royale. Sneak preview.",
+   alt:"Or <b>Water is Life</b> at Honorable Distillery, the one you were eyeing for Sat 10."}
+ ]}
+];
+
+const $ = s => document.querySelector(s);
+const toDate = (d,t) => new Date(`${d}T${t}:00-04:00`);
+const fmt = t => { let [h,m]=t.split(":").map(Number); const ap=h>=12?"PM":"AM"; h=h%12||12; return {hm:`${h}:${String(m).padStart(2,"0")}`, ap}; };
+const endStr = (d,t,mins) => { const e=new Date(toDate(d,t).getTime()+mins*60000); return e.toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit",timeZone:"America/Detroit"}); };
+
+function render(id){
+  const day = DAYS.find(d=>d.id===id);
+  document.querySelectorAll("nav button").forEach(b=>b.setAttribute("aria-selected", b.dataset.id===id));
+  $("#daynote").textContent = day.note;
+  const now = Date.now();
+  $("#slots").innerHTML = day.slots.map(s=>{
+    const f = fmt(s.t), st = toDate(day.date,s.t).getTime(), en = st + s.mins*60000;
+    const live = now>=st && now<en;
+    const cls = ["slot", s.martha?"martha":"", s.optional?"optional":"", live?"live":""].join(" ");
+    const tag = s.tag ? `<span class="tag">${s.tag}</span>` : s.optional ? `<span class="tag">Optional</span>` : "";
+    const title = s.link ? `<a href="${s.link}" target="_blank" rel="noopener">${s.title}</a>` : s.title;
+    return `<li class="${cls}"><div class="t">${f.hm}<span>${f.ap}</span></div><div class="b">${tag}
+      <h3>${title}</h3>
+      <div class="meta">${s.venue} · ${s.mins} min, ends ${endStr(day.date,s.t,s.mins)}</div>
+      <div class="why">${s.why}</div>
+      ${s.films?`<div class="films">${s.films}</div>`:""}
+      ${s.alt?`<div class="alt">${s.alt}</div>`:""}</div></li>`;
+  }).join("");
+  try{ localStorage.setItem("fc-day", id); }catch(e){}
+}
+
+function upNext(){
+  const now = Date.now(); let cur=null, next=null;
+  for(const d of DAYS) for(const s of d.slots){
+    const st = toDate(d.date,s.t).getTime(), en = st+s.mins*60000;
+    if(now>=st && now<en && !cur) cur={d,s};
+    if(st>now && !next) next={d,s};
+  }
+  const pick = cur || next; if(!pick) return;
+  const f = fmt(pick.s.t);
+  $("#now").hidden = false;
+  $("#nowLbl").textContent = cur ? "Happening now" : "Up next";
+  $("#nowWhat").textContent = `${pick.d.label} ${f.hm} ${f.ap} · ${pick.s.title}`;
+  $("#nowWhere").textContent = pick.s.venue;
+}
+
+$("#tabs").innerHTML = DAYS.map(d=>`<button role="tab" id="tab-${d.id}" data-id="${d.id}">${d.label}<small>${d.short}</small></button>`).join("");
+$("#tabs").addEventListener("click", e=>{ const b=e.target.closest("button"); if(b) render(b.dataset.id); });
+
+const today = new Date().toLocaleDateString("en-CA",{timeZone:"America/Detroit"});
+let start = (DAYS.find(d=>d.date===today)||{}).id;
+if(!start){ try{ start = localStorage.getItem("fc-day"); }catch(e){} }
+if(!DAYS.some(d=>d.id===start)) start = "fri";
+const hash = location.hash.slice(1); if(DAYS.some(d=>d.id===hash)) start = hash;
+render(start); upNext();
+setInterval(upNext, 60000);
+</script>
+</body>
+</html>
